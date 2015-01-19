@@ -9,7 +9,7 @@ Assuming that the current development version is 0.3-SNAPSHOT:
 7. `./sbt +publish`
 8. Go to `oss.sonatype.org`, review changes and *finalize* release.
 9. Update `version` in `project/Build.scala` to `0.4-SNAPSHOT`.
-10. Commit changes with "New release cycle" commit message.
+10. Commit changes with `New release cycle` commit message.
 11. `./sbt +publish` (new snapshot to make scaladoc link alive).
 12. Update `bokeh-scala-sample`, by using `0.3` in `version` and `libraryDependencies` in `build.sbt`.
 13. Add release notes to `v0.3` tag on GitHub.
