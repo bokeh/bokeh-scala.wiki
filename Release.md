@@ -2,7 +2,7 @@ Assuming that the current development version is 0.3-SNAPSHOT:
 
 1. Remove `-SNAPSHOT` suffix from `version` in `project/Build.scala`.
 2. Update `README.md` ("Usage" section and links to scaladoc).
-3. `./sbt +test`
+3. `./sbt +test +doc`
 4. Make sure everything is green under 2.10 and 2.11.
 5. Commit changes with `bokeh-scala 0.3` commit message.
 6. Tag this commit as `v0.3` and sign using your PGP key.
