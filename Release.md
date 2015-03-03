@@ -6,7 +6,7 @@ Assuming that the current development version is 0.3-SNAPSHOT:
 4. Make sure everything is green under 2.10 and 2.11.
 5. Commit changes with `bokeh-scala 0.3` commit message.
 6. Tag this commit as `v0.3` and sign using your PGP key.
-7. `./sbt +publishSigned`
+7. `./sbt +publishSigned +upload`
 8. Go to `oss.sonatype.org`, review changes and *finalize* release.
 9. Update `version` in `project/Build.scala` to `0.4-SNAPSHOT`.
 10. Commit changes with `New release cycle` commit message.
