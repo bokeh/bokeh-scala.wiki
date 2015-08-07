@@ -1,6 +1,6 @@
 Assuming that the current development version is 0.3-SNAPSHOT:
 
-1. Remove `-SNAPSHOT` suffix `version.sbt`.
+1. Remove `-SNAPSHOT` suffix in `version.sbt`.
 2. Update `README.md` ("Usage" section and links to scaladoc).
 3. `./sbt +test +doc`
 4. Make sure everything is green under 2.10 and 2.11.
